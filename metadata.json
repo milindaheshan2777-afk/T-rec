@@ -1,0 +1,11 @@
+{
+  "name": "FrameCast",
+  "description": "1080p screen recorder studio with all aspect ratios, system and mic audio mixing, automatic cursor zoom tracking, and live keystroke overlay.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
